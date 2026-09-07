@@ -1,6 +1,6 @@
 # Bible Synopsis — Privacy Policy
 
-**Effective Date: June 15, 2026**
+**Effective Date: September 7, 2026**
 
 Definitely Not A LLC ("we," "us," or "our") operates the Bible Synopsis mobile application (the "App"). This Privacy Policy explains how we collect, use, and protect information when you use our App.
 
@@ -10,16 +10,22 @@ Definitely Not A LLC ("we," "us," or "our") operates the Bible Synopsis mobile a
 
 ### 1.1 Information You Provide
 
-Bible Synopsis does not require account creation or any personal information to function. The only preference data stored is your selected Bible tradition (Protestant/Non-denominational or Catholic), which is saved locally on your device using Apple's standard UserDefaults mechanism. We have no access to this data.
+Bible Synopsis does not require account creation or any personal information to function, and we have no access to anything you enter.
+
+The App saves the following on your device using Apple's standard UserDefaults mechanism: your selected Bible tradition (Protestant/Non-denominational or Catholic), appearance and notification preferences, and your study activity — favorites, quiz scores, reading-plan progress, study streaks, scripture-memory progress, collections, and course progress.
+
+**Study journal notes.** Notes you write in the App's study journal are content you author. They are stored in the App's own storage on your device and, when you are signed in to iCloud, in your personal iCloud Documents container so they stay in sync across your devices — see Section 5.
 
 ### 1.2 Information Collected Automatically
 
-We do not operate any servers or backend services. We do not collect analytics, crash reports, or usage data directly. However, the following third-party services integrated into the App may collect certain data:
+We do not operate any application servers and we do not collect analytics, crash reports, or usage data. The App makes one outbound request of its own: on launch it fetches a small, static content-corrections file hosted on GitHub, so that factual corrections to study content can be delivered between App Store updates. That request sends no personal information; as with any web request, GitHub receives your device's IP address. The following third-party services integrated into the App may also collect certain data:
 
 | Service | Provider | Data Collected | Purpose |
 |---------|----------|---------------|---------|
 | Google AdMob | Google LLC | Device identifiers (IDFA if permitted), IP address, ad interaction data, device type, OS version | Serving banner and interstitial advertisements (free tier only) |
 | Apple StoreKit | Apple Inc. | Transaction data for in-app purchases | Processing the "Remove Ads" one-time purchase |
+| Apple iCloud | Apple Inc. | Your study journal notes, stored in your own iCloud account | Syncing your notes across your devices (only when you are signed in to iCloud) |
+| GitHub | GitHub, Inc. | IP address of the request | Serving the static content-corrections file described above |
 
 ---
 
@@ -44,7 +50,9 @@ On iOS 14.5 and later, Bible Synopsis will request your permission before allowi
 If you are located in the European Economic Area (EEA), the United Kingdom, or Switzerland, we are required to obtain your consent before serving personalized advertisements.
 
 **To manage or revoke your consent:**
-- Open Bible Synopsis → Settings → scroll to the bottom → tap **Ad Preferences**
+- Open Bible Synopsis → Settings → under **Support the App**, tap **Privacy Choices**
+
+(This option appears only where consent rules require it, such as in the EEA, the UK, and Switzerland.)
 
 You can also manage your Google ad settings at [https://adssettings.google.com](https://adssettings.google.com).
 
@@ -54,12 +62,16 @@ Withdrawing consent means Bible Synopsis will serve non-personalized (contextual
 
 ## 5. Data Storage and Security
 
-All user preference data (tradition selection, theme preference) is stored locally on your device. This data is:
+Your preferences and study activity (tradition, theme, favorites, quiz scores, reading-plan progress, streaks, scripture-memory progress, collections, and course progress) are stored locally on your device. This data is:
 
-- Never transmitted to our servers (we do not operate any servers)
+- Never transmitted to our servers (we do not operate any application servers)
 - Never shared with third parties
 - Protected by your device's built-in security
 - Removed if you delete the App
+
+**Study journal notes and iCloud.** If you are signed in to iCloud, the notes you write in the study journal are stored in your personal iCloud Documents container so they remain available across your devices. This is your own iCloud storage: the notes are handled by Apple under Apple's privacy policy, and **we cannot see or access them**. If you are not signed in to iCloud, notes are stored only on your device.
+
+Because iCloud storage belongs to your Apple account rather than to the App, **deleting Bible Synopsis does not by itself delete notes already synced to iCloud.** To remove them, delete the App's documents from iCloud (iOS Settings → your name → iCloud → Manage Account Storage), or delete individual notes in the App before uninstalling.
 
 ---
 
@@ -89,7 +101,7 @@ Since we do not collect, store, or sell personal information on our servers, you
 
 ### 9.2 European Residents (GDPR)
 
-Since all your data is stored locally on your device, you have full control over it. You can delete all App data by uninstalling Bible Synopsis. For ad-related data processing by Google, please refer to [Google's privacy tools](https://myaccount.google.com/data-and-privacy).
+Your data is stored on your own device and, for study journal notes, in your own iCloud account — so you retain full control of it. Uninstalling Bible Synopsis removes the data held on the device; journal notes synced to iCloud are removed through iCloud storage settings as described in Section 5. For ad-related data processing by Google, please refer to [Google's privacy tools](https://myaccount.google.com/data-and-privacy).
 
 ---
 

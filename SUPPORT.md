@@ -63,9 +63,9 @@ Absolutely. We welcome feedback on content accuracy, additional characters, book
 | Section | Coverage |
 |---------|----------|
 | Books | 73 books (Protestant: 66, Catholic: 73) with overview, themes, key passages, and practical takeaways |
-| Characters | 44+ biblical figures with biography, relationships, roles, and historical period |
-| Glossary | 51+ theological terms with definitions, pronunciation, category, and key scripture |
-| Timeline | 34+ events from Creation (~4000 BC) to the Early Church (~AD 70) |
+| Characters | 148 biblical figures with biography, relationships, roles, and historical period |
+| Glossary | 110 theological terms with definitions, pronunciation, category, and key scripture |
+| Timeline | 74 events from Creation (~4000 BC) to the Early Church (~AD 70) |
 
 ---
 
