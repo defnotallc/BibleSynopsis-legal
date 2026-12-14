@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Effective Date: June 15, 2026**
+**Effective Date: December 13, 2026**
 
 These Terms of Service ("Terms") govern your use of the Bible Synopsis mobile application ("App") developed and operated by Definitely Not A LLC ("we," "us," or "our"). By downloading, installing, or using the App, you agree to these Terms.
 
@@ -31,7 +31,7 @@ Bible Synopsis supports both the Protestant/Non-denominational canon (66 books) 
 
 ## 4. User Data
 
-All preference data you set in the App (tradition selection, theme) is stored locally on your device. We do not collect, transmit, or store your data on any server. Uninstalling the App will remove all locally stored preferences.
+Your preferences and study activity (such as tradition selection, appearance, and favorites) are stored on your device. Favorites sync through your own iCloud account, and study journal notes are stored in your iCloud Documents container, when you are signed in to iCloud; we do not operate servers that receive this data and cannot see it. Uninstalling the App removes the data held on your device, but not data already synced to iCloud. See the [Privacy Policy](README.md) for details.
 
 ---
 
