@@ -84,4 +84,4 @@ Absolutely. We welcome feedback on content accuracy, additional characters, book
 
 ---
 
-&copy; 2026 Definitely Not A LLC. All rights reserved.
+&copy; 2027 Definitely Not A LLC. All rights reserved.
