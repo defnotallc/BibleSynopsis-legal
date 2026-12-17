@@ -2,7 +2,7 @@
 
 We're here to help. For questions, feedback, bug reports, or feature requests, please email us at:
 
-**[defnota.official@gmail.com](mailto:defnota.official@gmail.com)**
+**[bible@defnota.com](mailto:bible@defnota.com)**
 
 We typically respond within 48 hours.
 
@@ -54,7 +54,7 @@ Bible Synopsis is a reference tool and does not include Bible text. All scriptur
 
 ### Can I suggest additions or corrections?
 
-Absolutely. We welcome feedback on content accuracy, additional characters, books, glossary terms, or timeline events. Please email us at [defnota.official@gmail.com](mailto:defnota.official@gmail.com) with your suggestion and the relevant source.
+Absolutely. We welcome feedback on content accuracy, additional characters, books, glossary terms, or timeline events. Please email us at [bible@defnota.com](mailto:bible@defnota.com) with your suggestion and the relevant source.
 
 ---
 
@@ -79,7 +79,7 @@ Absolutely. We welcome feedback on content accuracy, additional characters, book
 
 ## Contact
 
-- **Email:** [defnota.official@gmail.com](mailto:defnota.official@gmail.com)
+- **Email:** [bible@defnota.com](mailto:bible@defnota.com)
 - **Developer:** Definitely Not A LLC
 
 ---
